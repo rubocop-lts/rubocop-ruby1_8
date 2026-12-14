@@ -1,13 +1,14 @@
 {
-  "Rakefile:4068240581": [
+  "Rakefile:1451750052": [
     [73, 1, 20, "Rake/DuplicateTask: Task `docs` is defined at both Rakefile:71 and Rakefile:73.", 2220311588],
     [75, 1, 20, "Rake/DuplicateTask: Task `docs` is defined at both Rakefile:71 and Rakefile:75.", 2220311588],
     [77, 1, 20, "Rake/DuplicateTask: Task `docs` is defined at both Rakefile:71 and Rakefile:77.", 2220311588],
     [79, 1, 20, "Rake/DuplicateTask: Task `docs` is defined at both Rakefile:71 and Rakefile:79.", 2220311588],
     [81, 1, 20, "Rake/DuplicateTask: Task `docs` is defined at both Rakefile:71 and Rakefile:81.", 2220311588],
-    [83, 1, 20, "Rake/DuplicateTask: Task `docs` is defined at both Rakefile:71 and Rakefile:83.", 2220311588]
+    [83, 1, 20, "Rake/DuplicateTask: Task `docs` is defined at both Rakefile:71 and Rakefile:83.", 2220311588],
+    [85, 1, 20, "Rake/DuplicateTask: Task `docs` is defined at both Rakefile:71 and Rakefile:85.", 2220311588]
   ],
-  "rubocop-ruby1_8.gemspec:3391962941": [
+  "rubocop-ruby1_8.gemspec:3855243743": [
     [19, 32, 10, "Gemspec/RequiredRubyVersion: `required_ruby_version` and `TargetRubyVersion` (2.0, which may be specified in .rubocop.yml) should be equal.", 4072499287]
   ],
   "spec/rubocop/ruby1_8/version_spec.rb:3245706175": [
